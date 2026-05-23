@@ -1,0 +1,17 @@
+{
+  "name": "move-snap",
+  "version": "1.0.0",
+  "description": "MoveSnap - Ride & Haul Marketplace",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage"
+  },
+  "keywords": ["marketplace", "ride", "haul"],
+  "author": "truckkbuddy-cpu",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.5.0"
+  }
+}
